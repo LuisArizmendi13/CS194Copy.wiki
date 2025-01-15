@@ -5,12 +5,12 @@ We are a group of...
 Synopsis of project [will complete once product idea has been finalized]
 
 ## TEAM MEMBER MATRIX & CONTACT 
-Member | Skills | Personal Traits | Desired Growth | Weaknesses
---- | --- | --- | --- | ---
-Luis Arizmendi | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming
-Alana Esposito | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, Interpersonal communication
-Tolson Frantzen | AI, Machine Learning, Programming, GUI skills | Loves learning new programming languages | MatLAB | bad memory
-Shuvi Jha | Project management, building prototypes, & user testing| Strong opinions, organized | Comfort with GitHub| Sensitive to work environment
+Member | Skills | Personal Traits | Desired Growth | Weaknesses| Contact
+--- | --- | --- | --- | --- | ---
+Luis Arizmendi | User testing, CAD, Statistical Data | Very sensitive to work environment | Programming | Programming | larizmen@stanford.edu
+Alana Esposito | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, Interpersonal communication | alanaesp@stanford.edu
+Tolson Frantzen | AI, Machine Learning, Programming, GUI skills | Loves learning new programming languages | MatLAB | bad memory | tolsonf@stanford.edu
+Shuvi Jha | Project management, building prototypes, & user testing| Strong opinions, organized | Comfort with GitHub| Sensitive to work environment| jhashuvi@stanford.edu
 
 
 ## THEME SONG
