@@ -17,3 +17,4 @@ Shuvi Jha | Project management, building prototypes, & user testing| Strong opin
 [Livin' on a Prayer](https://www.youtube.com/watch?v=lDK9QqIzhwk) 
 
 ## Link to ReadMe: 
+https://github.com/StanfordCS194/win25-Team25/blob/main/README.md 
