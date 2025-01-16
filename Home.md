@@ -1,3 +1,6 @@
+
+![Untitled drawing (1)](https://github.com/user-attachments/assets/b9a181ac-9cc1-4889-8b57-ba276e70b71f)
+
 # Welcome to 5^2's Wiki!
 We are a group of... 
 
