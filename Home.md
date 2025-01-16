@@ -11,7 +11,7 @@ Synopsis of project [will complete once product idea has been finalized]
 Member | Skills | Personal Traits | Desired Growth | Weaknesses| Contact
 --- | --- | --- | --- | --- | ---
 Luis Arizmendi | User testing, CAD, Python, AI, robotics | Enjoys learning new technical skills and locking in through long nights | Version control with a larger group, web dev | C, assembly code, and remembering to contact | larizmen@stanford.edu
-Alana Esposito | Aesthetics and layout, building prototypes, AutoCAD | Disciplined | LaTeX, Planning Skills | Painting, Programming, Interpersonal communication | alanaesp@stanford.edu
+Alana Esposito | Planning, communication, Python, C, user interviews, storytelling | Curious and eager to learn more | Programming, prototyping | Not knowing where to start | alanaesp@stanford.edu
 Tolson Frantzen | AI, Machine Learning, Programming, GUI skills | Loves learning new programming languages | MatLAB | bad memory | tolsonf@stanford.edu
 Shuvi Jha | Project management, building prototypes, & user testing| Strong opinions, organized | Comfort with GitHub| Sensitive to work environment| jhashuvi@stanford.edu
 
