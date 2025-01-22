@@ -6,6 +6,8 @@ We are a group of...
 
 ## SYNOPSIS 
 Synopsis of project [will complete once product idea has been finalized]
+Menu optimization software for restaurants
+[PRD](https://docs.google.com/document/d/17h3wG72KDEfp6MS7K0vapIdJsoazbHawVnkDvA12_VA/edit?tab=t.0#heading=h.mzf2knh2cjc1)
 
 ## TEAM MEMBER MATRIX & CONTACT 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses| Contact
