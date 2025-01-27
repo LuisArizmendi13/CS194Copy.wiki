@@ -5,7 +5,7 @@
 We are a group of... 
 
 ## SYNOPSIS 
-Synopsis of project [will complete once product idea has been finalized]
+[Synopsis](https://docs.google.com/document/d/1Lmef7NDD-Cx8Ibt-6ldja6OP5MoInOxJVzp0FzoaSPs/edit?tab=t.0#heading=h.174y1za2yhz7) of project [will complete once product idea has been finalized]
 
 Menu optimization software for restaurants
 
