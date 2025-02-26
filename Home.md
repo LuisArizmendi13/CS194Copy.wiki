@@ -2,7 +2,7 @@
 ![Untitled drawing (1)](https://github.com/user-attachments/assets/b9a181ac-9cc1-4889-8b57-ba276e70b71f)
 
 # Welcome to 5^2's Wiki!
-We are a group of... 
+We are building a menu optimization platform for restaurants that help them make data-driven decisions to increase profit.
 
 ## SYNOPSIS 
 [Synopsis](https://docs.google.com/document/d/1Lmef7NDD-Cx8Ibt-6ldja6OP5MoInOxJVzp0FzoaSPs/edit?tab=t.0#heading=h.174y1za2yhz7) of project 
