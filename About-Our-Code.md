@@ -53,6 +53,14 @@ processSalesData.test.js - Tests the processSalesData functions
 sales_data.json - The test sales data
 
 ### Menus
+DishSelectionPopup.jsx - allow users to select dishes from a list of existing dishes
+
+MenuBox.jsx - display a menu item with options to view, set as live, or delete it
+
+MenuList.jsx - show list of menus
+
+NewMenuButton.jsx - add a new button
+
 
 ## Hooks
 useDishes.js - Gets dishes from table
