@@ -89,5 +89,7 @@ menuService.js - handles operations related to menus in a database, specifically
 auth.js - Cognito user authentication
 menuHelpers.js - allows for filtering and categorizing of menus
 
+
 aws-config.js - Configures AWS and Cognito
+
 App.js - defines the main application structure for a web application using React and React Router. It sets up routing for different pages and includes authentication checks to protect certain routes.
