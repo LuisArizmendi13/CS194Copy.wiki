@@ -2,10 +2,16 @@
 ![Untitled drawing (1)](https://github.com/user-attachments/assets/b9a181ac-9cc1-4889-8b57-ba276e70b71f)
 
 # Welcome to 5^2's Wiki!
-We are building a menu optimization platform for restaurants that help them make data-driven decisions to increase profit.
+We are building a menu optimization platform for restaurants that help them make data-driven decisions to increase profit. 
 
-## SYNOPSIS 
-[Synopsis](https://docs.google.com/document/d/1Lmef7NDD-Cx8Ibt-6ldja6OP5MoInOxJVzp0FzoaSPs/edit?tab=t.0#heading=h.174y1za2yhz7) of project 
+# Our product is: Menu Venue
+![Screenshot 2025-03-17 163434](https://github.com/user-attachments/assets/c5ce3d39-9739-43db-a28e-19c58e5d800b)
+
+## SYNOPSIS
+[Synopsis](https://docs.google.com/document/d/1Lmef7NDD-Cx8Ibt-6ldja6OP5MoInOxJVzp0FzoaSPs/edit?tab=t.0#heading=h.174y1za2yhz7) of project. 
+Menu Venue is a web application aimed towards small business owners, particularly restaurant owners. Menu Venue allows for dynamic menu adjustments and creation while providing sales analytics to help inform users in making changes to their menus. Our application will store the dishes and menus you create, and keep tabs on when you make them, when you set them to live, and the changes you make to them. Furthermore we incorporate the power of AI to help you make your menus from a simple file and to summarize collected data, making it accessible to a broad range of technically savvy users. 
+
+Furthermore our application demonstrates via a secondary application how a Point of sales (POS) service can be connected to facilate orders and track sales data.  
 
 Menu optimization software for restaurants
 
