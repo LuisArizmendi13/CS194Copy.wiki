@@ -4,7 +4,7 @@
 # Welcome to 5^2's Wiki!
 We are building a menu optimization platform for restaurants that help them make data-driven decisions to increase profit. 
 
-# Our product is: Menu Venue
+# Our product: Menu Venue
 ![Screenshot 2025-03-17 163434](https://github.com/user-attachments/assets/c5ce3d39-9739-43db-a28e-19c58e5d800b)
 
 ## SYNOPSIS
