@@ -2,7 +2,7 @@
 ## Menu Management System 
 * Feature: Create, edit, archive, and publish menus dynamically 
 * Implementation: 
-* Live Menu – Displays the active menu currently in use at the restaurant. Owners can edit, update, and export menus dynamically.
+1. Live Menu – Displays the active menu currently in use at the restaurant. Owners can edit, update, and export menus dynamically.
 * * My Menus – A menu repository where owners can manage past, seasonal, or special event menus, setting one as "Live" when needed. 
 Includes AI-generated menu creation capabilities.
 * * Dish Library – A centralized dish repository where restaurant owners can create, edit, and store individual dishes before adding them to menus.
