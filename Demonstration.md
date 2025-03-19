@@ -1,1 +1,1 @@
-Video coming soon!
+[Here](https://youtu.be/CSMxaIEs6Jw)
