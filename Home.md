@@ -8,16 +8,20 @@ We are building a menu optimization platform for restaurants that help them make
 ![Screenshot 2025-03-17 163434](https://github.com/user-attachments/assets/c5ce3d39-9739-43db-a28e-19c58e5d800b)
 
 ## SYNOPSIS of project: 
-Menu Venue is a web application aimed towards small business owners, particularly restaurant owners. We aim to build a Menu optimization software for restaurants. Menu Venue allows for dynamic menu adjustments and creation while providing sales analytics to help inform users in making changes to their menus. Our application will store the dishes and menus you create, and keep tabs on when you make them, when you set them to live, and the changes you make to them. Furthermore we incorporate the power of AI to help you make your menus from a simple file and to summarize collected data, making it accessible to a broad range of technically savvy users. 
+MenuVenue is a menu optimization platform designed to help small and medium-sized restaurant owners make data-driven menu decisions. Our platform analyzes sales trends, customer preferences, and seasonal patterns to optimize menus for profitability and efficiency.
 
-Furthermore our application demonstrates via a secondary application how a Point of sales (POS) service can be connected to facilate orders and track sales data.  
+We built two core applications:
+* Restaurant Manager Dashboard – Allows restaurant owners to create, edit, and analyze menus via our menu management system, analytics dashboard, and menu archive feature.
+* Point-of-Sales (POS) Simulation – Demonstrates how sales data can be captured in real time to inform menu insights.
+Our platform focuses on data management, analytics, and usability, making AI-driven insights accessible to restaurant owners without requiring technical expertise.
+
 
 directions: [Synopsis](https://docs.google.com/document/d/1Lmef7NDD-Cx8Ibt-6ldja6OP5MoInOxJVzp0FzoaSPs/edit?tab=t.0#heading=h.174y1za2yhz7) 
 
 ### Development: 
-Please visit our [PRD](https://docs.google.com/document/d/17h3wG72KDEfp6MS7K0vapIdJsoazbHawVnkDvA12_VA/edit?tab=t.0#heading=h.mzf2knh2cjc1) for content of how we relized our project., 
+Please view our [PRD](https://docs.google.com/document/d/17h3wG72KDEfp6MS7K0vapIdJsoazbHawVnkDvA12_VA/edit?tab=t.0#heading=h.mzf2knh2cjc1).
 
-Check out [Building]() for info on our applications development over time.
+Check out [Building]() for information on our application's development over the course of the quarter.
 
 ## TEAM MEMBER MATRIX & CONTACT 
 Member | Skills | Personal Traits | Desired Growth | Weaknesses| Contact
@@ -35,5 +39,5 @@ Shuvi Jha | Project management, building prototypes, & user testing| Strong opin
 https://github.com/StanfordCS194/win25-Team25/blob/main/README.md  
 
 ## Link to Live Website : 
--outdated but a demo on how our application could be hosted using aws (currently runs on localhost)
+This is outdated, but here is a demo of how our application could be hosted using AWS. Currently, it runs on local host.
 http://cs194w25.s3-website.us-east-2.amazonaws.com/ 
