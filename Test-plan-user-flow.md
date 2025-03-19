@@ -28,7 +28,7 @@ Simulate long time usage or accumulation of experience by creating users with da
 
 If you are stuck or frustrated, please feel free to ask the member of the team sitting with you for help. Additionally, please note anything—big or small—that would improve your user experience.
 
-## Provide at least one, pre-baked workflow to get users started
+## Workflow to get started
 Start by opening up the Menu Venue webpage. Then please navigate towards the Dishes page, and input several different of your choice.  From there, head over to the “Live Menu” page and begin creating a menu. Try adding several different sets of dishes and see how the menus operate. Afterwards, head over to the analytics page. At this stage, this is more to test the current UI rather than show actual feature integration. Please look over the graphs and sample data and give your feedback on how and what data is presented..  In our experience you should plan on about 5 minutes of time to explore and leave feedback.
 
 
