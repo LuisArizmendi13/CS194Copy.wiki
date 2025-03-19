@@ -30,3 +30,5 @@ Key takeaways:
 Ways our solution responds: 
 - Menu archive for storing past menus
 - Insights on what dishes sell well in different seasons and weather conditions
+
+Notes: https://docs.google.com/document/d/10PE8B6pu7kK3cKKm8CwYbxPm3_axtX3_VyCDhGjeHEg/edit?tab=t.0
