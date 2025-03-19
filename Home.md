@@ -15,9 +15,6 @@ We built two core applications:
 * Point-of-Sales (POS) Simulation – Demonstrates how sales data can be captured in real time to inform menu insights.
 Our platform focuses on data management, analytics, and usability, making AI-driven insights accessible to restaurant owners without requiring technical expertise.
 
-
-directions: [Synopsis](https://docs.google.com/document/d/1Lmef7NDD-Cx8Ibt-6ldja6OP5MoInOxJVzp0FzoaSPs/edit?tab=t.0#heading=h.174y1za2yhz7) 
-
 ### Development: 
 Please view our [PRD](https://docs.google.com/document/d/17h3wG72KDEfp6MS7K0vapIdJsoazbHawVnkDvA12_VA/edit?tab=t.0#heading=h.mzf2knh2cjc1).
 
