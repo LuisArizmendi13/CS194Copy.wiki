@@ -34,7 +34,3 @@ Shuvi Jha | Project management, building prototypes, & user testing| Strong opin
 
 ## Link to ReadMe: 
 https://github.com/StanfordCS194/win25-Team25/blob/main/README.md  
-
-## Link to Live Website : 
-This is outdated, but here is a demo of how our application could be hosted using AWS. Currently, it runs on local host.
-http://cs194w25.s3-website.us-east-2.amazonaws.com/ 
