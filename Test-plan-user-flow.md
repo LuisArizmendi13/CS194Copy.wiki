@@ -22,15 +22,6 @@ You’re welcome to explore and test MenuVenue however you see fit. However, the
 
 Basic required functionality: Functional vetting and testing, common user actions. Basically, verifying that things in the app work as intended. The major exception is log-in / account systems as we are still in the process of integrating with existing authentication systems.
 
-UI Comparisons.  
-A/B tests for different ways UI/UX could be presented to users
-Core feature/benefit evaluation. 
-Can you simulate circumstances that will help you determine if those core features/benefits you identified in your PRD have been achieved?  
-For example, in this testing opportunity one thing you can do is “fast forward” and pretend it is 3 months, 6 months or years down the road and do things like pre-populate your app with data that a longer time user would have accumulated.  This then unlocks opportunities to present the core value to users in different ways and gauge reactions.  
-You might also wish to A/B test different value propositions based on unlocked achievements, accumulated data or potential partnerships
-
-Consider a user of a driving efficiency app; you could create an account with years worth of driving data and then present to that user various awards for good driving.  You might also wish to present things like insurance discounts for good driving to see how much that increases your value proposition.  Again, your goal is to gain further understanding of where your core value truly lies - this exploration is a key part of identifying product market fit.
-
 ## Performance testing	
 Orchestrate multi-user scenarios or other potential performance bottlenecks to evaluate how our implementation performs
 Simulate long time usage or accumulation of experience by creating users with data that would normally take years to accumulate. (e.g., set up testers with an advanced level user in a game or a user with a large and established friend list for a social app)
