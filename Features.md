@@ -2,7 +2,7 @@
 ## Menu Management System 
 * Feature: Create, edit, archive, and publish menus dynamically 
 * Implementation: 
-1. Live Menu – Displays the active menu currently in use at the restaurant. Owners can edit, update, and export menus dynamically.
+* * Live Menu – Displays the active menu currently in use at the restaurant. Owners can edit, update, and export menus dynamically.
 * * My Menus – A menu repository where owners can manage past, seasonal, or special event menus, setting one as "Live" when needed. 
 Includes AI-generated menu creation capabilities.
 * * Dish Library – A centralized dish repository where restaurant owners can create, edit, and store individual dishes before adding them to menus.
@@ -10,24 +10,24 @@ Includes AI-generated menu creation capabilities.
 ## Analytics Dashboard 
 * Feature: Dashboard that allows restaurant managers to analyze sales trends and make data-driven decisions 
 Implementation: 
-* AI Analytics Assistant – Users can ask natural language questions such as "What are my top-selling items?", "How can I improve profitability?", or "Which items should I remove from my menu?" Integrated OpenAI API interprets queries and provides data-backed insights
-Customizable Data Visualizations – Users can toggle charts on/off to reduce cognitive overload and display only relevant data.
-Available visualizations include:
-Best Selling Items
-Revenue vs Profit
-Time of Day Analysis
-Day of Week Analysis
-Weather Performance (planned future feature)
-Seasonal Performance (planned future feature)
-Each visualization includes an explanation of how to interpret the data.
-
+* AI Analytics Assistant – Users can ask natural language questions such as "What are my top-selling items?", "How can I improve profitability?", or "Which items should I remove from my menu?" 
+* * Integrated OpenAI API interprets queries and provides data-backed insights
+* * Customizable Data Visualizations – Users can toggle charts on/off to reduce cognitive overload and display only relevant data.
+* * Available visualizations include:
+* * * Best Selling Items
+* * * Revenue vs Profit
+* * * Time of Day Analysis
+* * * Day of Week Analysis
+* * * Weather Performance (planned future feature)
+* * *Seasonal Performance (planned future feature)
+* * Each visualization includes an explanation of how to interpret the data.
 
 
 ## Archive Page 
 * Feature: A calendar-based archive that lets restaurant owners view past menus and their performance.
 * Implementation: 
-Interactive Calendar View – users can select specific dates to see which menu was running and review its items and overall performance
-Recent Menus List – displays the most recently archived menus for quick access 
+* * Interactive Calendar View – users can select specific dates to see which menu was running and review its items and overall performance
+* * Recent Menus List – displays the most recently archived menus for quick access 
 
 ## Order History Page 
 * Feature: A page that allows restaurant owners to view past orders
