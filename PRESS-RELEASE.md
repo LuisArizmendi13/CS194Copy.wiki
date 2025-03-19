@@ -1,4 +1,4 @@
-### # **FOR IMMEDIATE RELEASE**
+### **FOR IMMEDIATE RELEASE**
 
 **July 23, 2025**
 
