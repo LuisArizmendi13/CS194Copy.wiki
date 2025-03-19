@@ -1,7 +1,7 @@
-## **FOR IMMEDIATE RELEASE**
-## **July 23, 2025**
+**FOR IMMEDIATE RELEASE**
+**July 23, 2025**
 
-# **5^2 Launches Restaurant Menu Engineering Platform, Menu Venue**
+**5^2 Launches Restaurant Menu Engineering Platform, Menu Venue**
 
 Stanford, CA - Today, software development company, 5^2, launched Menu Venue, a product that uses intuitive user interfaces and artificial intelligence to design better menus. Menu Venue keeps track of trends both in and around restaurants, keeping menus at the forefront of customers’ palates. 
 
