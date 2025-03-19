@@ -1,0 +1,46 @@
+What We Built In This Phase
+Menu Management System 
+Feature: Create, edit, archive, and publish menus dynamically 
+Implementation: 
+Live Menu – Displays the active menu currently in use at the restaurant. Owners can edit, update, and export menus dynamically.
+My Menus – A menu repository where owners can manage past, seasonal, or special event menus, setting one as "Live" when needed. 
+Includes AI-generated menu creation capabilities.
+Dish Library – A centralized dish repository where restaurant owners can create, edit, and store individual dishes before adding them to menus.
+
+Analytics Dashboard 
+Feature: Dashboard that allows restaurant managers to analyze sales trends and make data-driven decisions 
+Implementation: 
+AI Analytics Assistant – Users can ask natural language questions such as "What are my top-selling items?", "How can I improve profitability?", or "Which items should I remove from my menu?" Integrated OpenAI API interprets queries and provides data-backed insights
+Customizable Data Visualizations – Users can toggle charts on/off to reduce cognitive overload and display only relevant data.
+Available visualizations include:
+Best Selling Items
+Revenue vs Profit
+Time of Day Analysis
+Day of Week Analysis
+Weather Performance
+Seasonal Performance (planned future feature)
+Each visualization includes an explanation of how to interpret the data.
+
+
+
+Archive Page 
+Feature: A calendar-based archive that lets restaurant owners view past menus and their performance.
+Implementation: 
+Interactive Calendar View – users can select specific dates to see which menu was running and review its items and overall performance
+Recent Menus List – displays the most recently archived menus for quick access 
+
+Order History Page 
+Feature: A page that allows restaurant owners to view past orders
+Implementation: Displays dish name, quantity, total price, and timestamp for each order; updates automatically with the latest order history 
+
+What We Want to Build in the Next Phase
+POS System Integration – Move beyond our simulated POS system to integrate with real-world restaurant POS platforms.
+Advanced AI-Driven Recommendations – Expand our AI Assistant to proactively suggest menu changes, pricing optimizations, and seasonal recommendations based on historical trends.
+Enhanced Archive Analytics – Allow restaurant owners to compare past menu performance across multiple timeframes (e.g., "How did last winter’s menu perform compared to this year?").
+ Inventory & Cost Analysis Integration – Develop tools to:
+Track ingredient availability and pricing using inventory APIs.
+Suggest menu adjustments based on supply chain fluctuations.
+Customer Behavior Analysis – Implement customer segmentation features that analyze:
+Order patterns by demographics, time of day, and frequency.
+Repeat vs. new customer behaviors to improve menu targeting strategies.
+
