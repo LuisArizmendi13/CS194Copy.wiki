@@ -64,11 +64,11 @@ The **website** folder is the core of the project and is organized as follows:
 
 #### Main Files
 - **App.js:** Defines the application’s main structure and routing.
-- **aws-config.js:** Contains configuration for AWS and Cognito services.
+- **aws-config.js:** Configure's AWS and Cognito services.
 
 #### Pages
 
-The application’s pages are located in `src/Pages` and include:
+The application’s main pages are located in `src/Pages` and include:
 
 - **AnalyticsPage.jsx:** Displays analytics insights with charts (powered by Recharts).
 - **ArchivePage.jsx:** Archives past menus and historical sales data.
