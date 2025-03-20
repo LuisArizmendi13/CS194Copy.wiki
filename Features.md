@@ -90,7 +90,19 @@ Here use the buttons to cancel r scroll through your dishes, viewing their ingre
 Lets check out our newly set to live Menu!  
 
 ### AI Generate Button 
-An alternative method to make a menu is to use the AI Generate button instead. The idea of this is to use a photo or pdf of a preexisting menu and use the power of AI to make the menu for you. No need to go through the tedious process of making it yourself. 
+An alternative method to make a menu is to use the AI Generate button instead. The idea of this is to use a photo or pdf of a preexisting menu and use the power of AI to make the menu for you. No need to go through the tedious process of making it yourself.  
+
+![Screenshot 2025-03-19 221425](https://github.com/user-attachments/assets/7930c827-10ce-45b3-b9a2-aadaf2eda580) 
+
+![Screenshot 2025-03-19 221504](https://github.com/user-attachments/assets/d50d9022-7f71-4768-b4af-d141bbb2c772)
+
+![Screenshot 2025-03-19 221532](https://github.com/user-attachments/assets/6e3c47bc-cc42-4546-80c4-7a8ba7f3da4d) 
+
+![Screenshot 2025-03-19 221550](https://github.com/user-attachments/assets/0cc6e627-1bdd-4842-a536-f06cdb58bc39)
+
+![Screenshot 2025-03-19 221625](https://github.com/user-attachments/assets/53605c7a-2b94-4ce1-9738-f60b6189551a)
+
+![Screenshot 2025-03-19 221648](https://github.com/user-attachments/assets/d7027c9e-95ce-4d47-a111-836b477719f9)
 
 ### Dishes Library 
 Clicking to the Dishes Library Page you will be shown all the dishes you have. There are also associated buttons to edit them, delete them, and links to drop down the ingredients per dish.
