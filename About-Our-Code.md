@@ -183,10 +183,7 @@ The `src/components` directory is organized into subfolders based on functionali
 
 ## Summary
 
-This wiki page outlines the overall architecture of the repository. The code base is separated into two main projects with distinct responsibilities: one for quick menu interactions (client-menu) and one for the full-scale website with robust backend and frontend features (website). The clear segmentation into pages, components, services, hooks, and utilities ensures that the project is modular, scalable, and maintainable.
+This wiki page outlines the overall architecture of the repository. The code base is separated into two main projects with distinct responsibilities: one for customer interactions (client-menu) and one for the business side management (website). The clear segmentation into pages, components, services, hooks, and utilities ensures that the project is modular, scalable, and maintainable.
 
-For further details, developers should refer to the individual README files within each subdirectory and review the inline documentation within the source files.
-
-*This documentation was generated based on the latest directory structure found in [`project_structure.txt`]().*
 
 
