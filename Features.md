@@ -121,14 +121,16 @@ Here is an example of one graph showing best selling items. It also includes a b
 
 ![Screenshot 2025-03-19 005235](https://github.com/user-attachments/assets/588484ab-06ff-446e-b1d6-533f656d7f32)
 
-# MenuVenue: 
+# Menu Venue: 
 
-This is the application for our audience's clients: customers. This application allows people to find and order from a restaurant, it is not blocked by a sign in page. It primary serves as a demonstration of how a POS can be integrated with our application. 
+This is the application for our audience's clients (separate web app then Menu Venue Pro): customers. This application allows people to find and order from a restaurant, it is not blocked by a sign in page. It primary serves as a demonstration of how a POS can be integrated with our application. Ideally in the future our users can use alternatives like Toast or square (or even this if they like, but if they have preexisting tools it may be easier to not change). Also this would be powered with payment software either created or something like stripe. 
 
 ## Order 
 
-![Screenshot 2025-03-19 005147](https://github.com/user-attachments/assets/f2cc311c-adf4-4f1e-9976-27d648ba976e)
+![Screenshot 2025-03-19 005147](https://github.com/user-attachments/assets/f2cc311c-adf4-4f1e-9976-27d648ba976e) 
+When first accessing this application a customer will be given this page without the Menu. First they will search by name the restaurant they want to buy from. After it will appear and they will see the menu. They can enter how much of every dish they want and click the green place order button to make the order. 
 
 ## Order Summary 
+After ordering they will be prompted with a summary of their order. This order will be reflected in the orders page in Menu Venue Pro, while also being added to sales data stored in dynamoDB tables
 
 ![Screenshot 2025-03-19 005214](https://github.com/user-attachments/assets/6216953c-8cd9-4425-9fc9-b967adf2ad00) 
