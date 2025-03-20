@@ -112,14 +112,18 @@ After asking and giving it a few seconds to load you will be given a response! L
 Here is an example of one graph showing best selling items. It also includes a box below showing a helpful description of what the data is showing. Remember we have many more graphs as you scroll through the page.
 
 ## Archive Page: 
+The archive page is made to show users a calendar view of all the dishes they made and set live on a given day. This way they can document what they have done in the past. Furthermore it could be useful in bringing back seasonal menus. 
+![Screenshot 2025-03-19 221334](https://github.com/user-attachments/assets/a840bb94-ac86-4f25-8ff0-2ef12e52122d)  
+In this page you will see information boxes with further details on the page, and a calendar to see the menus you made. The calendar has buttons to navigate month to month. Click on a day to see details about it, like the menu items on that day as shown below.
 
-![Screenshot 2025-03-19 221334](https://github.com/user-attachments/assets/a840bb94-ac86-4f25-8ff0-2ef12e52122d)
+![Screenshot 2025-03-19 221354](https://github.com/user-attachments/assets/14786466-2d04-4b59-8312-5f960a614c10) 
 
-![Screenshot 2025-03-19 221354](https://github.com/user-attachments/assets/14786466-2d04-4b59-8312-5f960a614c10)
+This page given it has not been used by restaurants yet has not been integrated with the existing tables and draws on mock data only. It is missing features like bringing back menus and viewing full details and comparing it with current menus. Further development of the features available on this page is necessary. 
 
-## Orders Page   
+## Orders Page  
 
-![Screenshot 2025-03-19 005235](https://github.com/user-attachments/assets/588484ab-06ff-446e-b1d6-533f656d7f32)
+The orders page shows all the orders coming in from customers entered in the Menu Venue web app. 
+![Screenshot 2025-03-19 005235](https://github.com/user-attachments/assets/588484ab-06ff-446e-b1d6-533f656d7f32) 
 
 # Menu Venue: 
 
