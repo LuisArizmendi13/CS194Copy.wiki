@@ -11,7 +11,7 @@ The repository contains two main projects:
 - **client-menu:** A lightweight React application focused on menu display and ordering.
 - **website:** The primary web application that includes a full-featured front end, backend server, and extensive support for analytics, authentication, and menu management.
 
-For a complete directory layout, refer to the [`project_structure.txt`]() file.
+For a complete directory layout, refer to the [`project_structure.txt`](https://github.com/StanfordCS194/win25-Team25/blob/main/project_structure.txt) file.
 
 ---
 
