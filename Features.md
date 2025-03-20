@@ -142,7 +142,13 @@ This page given it has not been used by restaurants yet has not been integrated 
 ## Orders Page  
 
 The orders page shows all the orders coming in from customers entered in the Menu Venue web app. 
-![Screenshot 2025-03-19 005235](https://github.com/user-attachments/assets/588484ab-06ff-446e-b1d6-533f656d7f32) 
+![Screenshot 2025-03-19 005235](https://github.com/user-attachments/assets/588484ab-06ff-446e-b1d6-533f656d7f32)  
+
+## To sign out
+Click Sign out from the profile picture to sign out. We still need to add functionality to view your profile and view your settings. 
+
+![Screenshot 2025-03-19 233240](https://github.com/user-attachments/assets/3e9d47ff-16b1-4037-ab89-85f1cf045fa7)
+
 
 # Menu Venue: 
 
