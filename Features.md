@@ -61,7 +61,6 @@ This is the application for our audience: restaurant owners.
 ## Dashboard Page:  
 ![Screenshot 2025-03-19 004832](https://github.com/user-attachments/assets/7250afd4-5929-485d-96d4-0d090f08229e)
 
-
 ## Menu Page: 
 
 ### Live Menu 
@@ -70,22 +69,41 @@ This is the application for our audience: restaurant owners.
 ### My Menus 
 ![Screenshot 2025-03-19 004928](https://github.com/user-attachments/assets/31094406-8bf3-45dc-8c26-1e6ac6e66dd1)  
 
-![Screenshot 2025-03-19 004957](https://github.com/user-attachments/assets/865c5e7a-4331-42c3-bc08-456825f4471d)
+![Screenshot 2025-03-19 004957](https://github.com/user-attachments/assets/865c5e7a-4331-42c3-bc08-456825f4471d) 
+
+![Screenshot 2025-03-19 005049](https://github.com/user-attachments/assets/1ed74e94-7a53-4824-ab85-c0862504773e)
+
+![Screenshot 2025-03-19 005108](https://github.com/user-attachments/assets/0a887353-17f1-4081-aa3c-58606f034bff)
 
 ### Dishes Library  
 ![Screenshot 2025-03-19 005020](https://github.com/user-attachments/assets/dc5196be-17b6-4209-8370-b86cb35e3027)
 
-## Analytics Page:  
+## Analytics Page:   
 
+![Screenshot 2025-03-19 221247](https://github.com/user-attachments/assets/1ce0cadb-a46d-4f6c-831d-b8e532d04e6d) 
+
+![Screenshot 2025-03-19 221226](https://github.com/user-attachments/assets/01ebe146-cf04-4e27-a93e-be205afb2cf5) 
+
+![Screenshot 2025-03-19 221309](https://github.com/user-attachments/assets/0192634a-3443-411e-b04c-9376759347b5)
 
 ## Archive Page: 
 
-## Orders Page 
+![Screenshot 2025-03-19 221334](https://github.com/user-attachments/assets/a840bb94-ac86-4f25-8ff0-2ef12e52122d)
+
+![Screenshot 2025-03-19 221354](https://github.com/user-attachments/assets/14786466-2d04-4b59-8312-5f960a614c10)
+
+## Orders Page   
+
+![Screenshot 2025-03-19 005235](https://github.com/user-attachments/assets/588484ab-06ff-446e-b1d6-533f656d7f32)
 
 # MenuVenue: 
 
 This is the application for our audience's clients: customers. This application allows people to find and order from a restaurant, it is not blocked by a sign in page. It primary serves as a demonstration of how a POS can be integrated with our application. 
 
-## Order
+## Order 
+
+![Screenshot 2025-03-19 005147](https://github.com/user-attachments/assets/f2cc311c-adf4-4f1e-9976-27d648ba976e)
 
 ## Order Summary 
+
+![Screenshot 2025-03-19 005214](https://github.com/user-attachments/assets/6216953c-8cd9-4425-9fc9-b967adf2ad00) 
