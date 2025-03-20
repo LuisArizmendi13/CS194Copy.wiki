@@ -55,28 +55,47 @@ This page outlines the features developed throughout the project, highlights rem
 This is the application for our audience: restaurant owners. 
 
 ## Sign In/Up page:  
-![Screenshot 2025-03-19 004711](https://github.com/user-attachments/assets/805315b6-2f66-4b60-8bac-aac409c0ad83)
+![Screenshot 2025-03-19 004711](https://github.com/user-attachments/assets/805315b6-2f66-4b60-8bac-aac409c0ad83) 
+Using AWS Cognito our web application for restaurant owners, we are able to keep track of different individuals restaurant data and secure it. In order to access ones account you will need to sign in, however if you are a first time user you can sign in with the link below. For those who are not signed in this is the first page you will be direct to when accessing the site. Signing in is done by using an email  and your password you made. 
+
 ![Screenshot 2025-03-19 004752](https://github.com/user-attachments/assets/8e0f5638-6798-4e6a-842f-519ef99908c9)
+In the Sign up page you will enter your email you want to use (you will receive an email to confirm it/ verify your account), a password, and a restaurant ID, basically the restaurant name you want to use.  
 
 ## Dashboard Page:  
-![Screenshot 2025-03-19 004832](https://github.com/user-attachments/assets/7250afd4-5929-485d-96d4-0d090f08229e)
+![Screenshot 2025-03-19 004832](https://github.com/user-attachments/assets/7250afd4-5929-485d-96d4-0d090f08229e) 
+After signing in you will be brought to the dashboard page. The bar at the top is the navbar which you will you use to navigate across the website. From the dashboard user can can read about what each page on the navbar does and the general flow of our site. There is also a dashboard widget at the bottom left, while this is currently not tied to your account it provides more links to the pages and should eventually display all the restaurants you have made. At the bottom left there is a QR code which will link to a customer side (Menu Venue) application, scroll down to see more. However the site is currently only complete while running from local host so this will only take you to the website if you are running the second site too. If you use your cell phone you will need to add your IP address to the url. However the link at the bottom will also take you to the site.  
 
-## Menu Page: 
+## Menu Page:  
+Once you click the menu bar at the navbar you will be direct to the Menu page. Here there are tabs which take you to Live Menu, My Menus, and Dish Library. All Menu, Dish, and order data is stored in AWS DynamoDB tables. Menus in the menu table and Dishes on the dish table in which orders for each dish are stored as well. 
 
 ### Live Menu 
-![Screenshot 2025-03-19 004907](https://github.com/user-attachments/assets/1356eb65-8d26-4fd0-a372-1987b0a7f77c)
+![Screenshot 2025-03-19 004907](https://github.com/user-attachments/assets/1356eb65-8d26-4fd0-a372-1987b0a7f77c)   
+
+In live menu you can see what menu you have set to live. A live menu is the menu you have currently set to view and to order from for a client/ customer. The menu displays dishes, and lets you see their prices and ingredients. You can also use the export button to download a pdf version of the page, in case this is useful for the client. (EX: to make paper menus for printing) 
 
 ### My Menus 
-![Screenshot 2025-03-19 004928](https://github.com/user-attachments/assets/31094406-8bf3-45dc-8c26-1e6ac6e66dd1)  
+![Screenshot 2025-03-19 004928](https://github.com/user-attachments/assets/31094406-8bf3-45dc-8c26-1e6ac6e66dd1) 
+To make menus and view all the menus you have made navigate to My Menus! Here you can see all that and also modify, edit, or deleate any of your menus.  
 
 ![Screenshot 2025-03-19 004957](https://github.com/user-attachments/assets/865c5e7a-4331-42c3-bc08-456825f4471d) 
+You can also by using the Set Live button change which menu is set to live in this case we changed our live menu from AI 18 to Hello. TO actually make a menu click the Blue + New Menu Button (or AI Generate which we will discuss later) 
 
-![Screenshot 2025-03-19 005049](https://github.com/user-attachments/assets/1ed74e94-7a53-4824-ab85-c0862504773e)
+![Screenshot 2025-03-19 005049](https://github.com/user-attachments/assets/1ed74e94-7a53-4824-ab85-c0862504773e)  
+In the image above we can see the inputs needed to make a new menu. When selecting pages you will be brought to the popup below.
 
-![Screenshot 2025-03-19 005108](https://github.com/user-attachments/assets/0a887353-17f1-4081-aa3c-58606f034bff)
+![Screenshot 2025-03-19 005108](https://github.com/user-attachments/assets/0a887353-17f1-4081-aa3c-58606f034bff)  
+Here use the buttons to cancel r scroll through your dishes, viewing their ingredients, and selecting the dishes you want to add to your menu. Once you are complete push Update Selection, leave the popup and save menu. Now when you return to a refreshed My Menus you will see the new menu! 
 
-### Dishes Library  
-![Screenshot 2025-03-19 005020](https://github.com/user-attachments/assets/dc5196be-17b6-4209-8370-b86cb35e3027)
+![Screenshot 2025-03-19 005020](https://github.com/user-attachments/assets/dc5196be-17b6-4209-8370-b86cb35e3027) 
+Lets check out our newly set to live Menu!  
+
+### AI Generate Button 
+An alternative method to make a menu is to use the AI Generate button instead. The idea of this is to use a photo or pdf of a preexisting menu and use the power of AI to make the menu for you. No need to go through the tedious process of making it yourself. 
+
+### Dishes Library
+![Screenshot 2025-03-19 224211](https://github.com/user-attachments/assets/16e97e48-483a-45a7-9045-2f1110277063)
+![Screenshot 2025-03-19 224239](https://github.com/user-attachments/assets/af239582-fe4f-4c9c-9ffd-32dc15431a82)
+
 
 ## Analytics Page:   
 
