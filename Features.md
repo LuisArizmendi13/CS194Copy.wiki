@@ -1,6 +1,7 @@
 # Features 
-# What We Built In This Phase
+This page outlines the features developed throughout the project, highlights remaining tasks, and includes screenshots of our application.
 
+# What We Built In This Phase
 ## Menu Management System 
 * **Feature:** Create, edit, archive, and publish menus dynamically 
 * **Implementation:**  
