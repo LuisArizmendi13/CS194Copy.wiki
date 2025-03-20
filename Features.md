@@ -92,18 +92,24 @@ Lets check out our newly set to live Menu!
 ### AI Generate Button 
 An alternative method to make a menu is to use the AI Generate button instead. The idea of this is to use a photo or pdf of a preexisting menu and use the power of AI to make the menu for you. No need to go through the tedious process of making it yourself. 
 
-### Dishes Library
-![Screenshot 2025-03-19 224211](https://github.com/user-attachments/assets/16e97e48-483a-45a7-9045-2f1110277063)
+### Dishes Library 
+Clicking to the Dishes Library Page you will be shown all the dishes you have. There are also associated buttons to edit them, delete them, and links to drop down the ingredients per dish.
+![Screenshot 2025-03-19 224211](https://github.com/user-attachments/assets/16e97e48-483a-45a7-9045-2f1110277063) 
+To make a new dish click the green + New Dish button. Adding new dishes will not only add them here but will let you add this new dish to your menus as shown before with existing dishes.
 ![Screenshot 2025-03-19 224239](https://github.com/user-attachments/assets/af239582-fe4f-4c9c-9ffd-32dc15431a82)
-
+After clicking the new dish button you will be prompted this pop up to enter details about your dish. There is also a drop down to select existing ingredients from but you can also add nee ones. There are cancel buttons and save dish button. 
 
 ## Analytics Page:   
+To give our users a way to make informed decision on how and what to change about their menus we have this page to display analytics about their menu performance. Note: this page uses mock up data to show what a restaurant that has had data collected for a while would look like. Eventually we will have this integrated with only a restaurants actual sales data, slowly growing after sales.  
+ 
+![Screenshot 2025-03-19 221247](https://github.com/user-attachments/assets/1ce0cadb-a46d-4f6c-831d-b8e532d04e6d)  
+The image above shows the what the page looks like at first glance (scroll down the real site to see all metrics and graphs we will focus on one in this documentation) Lets start off by entering a question into our AI assistant to get a rundown on our data. This assistant allows one to ask an AI (powered by a chatgpt API, fed the data that the analytics page draws from) a question about the data, in case one wants a quick summary, answer about their data, or finds charts to cumbersome. 
 
-![Screenshot 2025-03-19 221247](https://github.com/user-attachments/assets/1ce0cadb-a46d-4f6c-831d-b8e532d04e6d) 
-
-![Screenshot 2025-03-19 221226](https://github.com/user-attachments/assets/01ebe146-cf04-4e27-a93e-be205afb2cf5) 
+![Screenshot 2025-03-19 221226](https://github.com/user-attachments/assets/01ebe146-cf04-4e27-a93e-be205afb2cf5)  
+After asking and giving it a few seconds to load you will be given a response! Lets check out a graph.
 
 ![Screenshot 2025-03-19 221309](https://github.com/user-attachments/assets/0192634a-3443-411e-b04c-9376759347b5)
+Here is an example of one graph showing best selling items. It also includes a box below showing a helpful description of what the data is showing. Remember we have many more graphs as you scroll through the page.
 
 ## Archive Page: 
 
