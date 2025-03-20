@@ -11,7 +11,7 @@ The repository contains two main projects:
 - **client-menu:** A lightweight React application focused on menu display and ordering.
 - **website:** The primary web application that includes a full-featured front end, backend server, and extensive support for analytics, authentication, and menu management.
 
-For a complete directory layout, refer to the [`project_structure.txt`](&#8203;:contentReference[oaicite:0]{index=0}&#8203;:contentReference[oaicite:1]{index=1}) file.
+For a complete directory layout, refer to the [`project_structure.txt`]() file.
 
 ---
 
@@ -29,6 +29,7 @@ The project makes use of several key libraries and services:
 ## Directory Structure
 
 At the top level, the repository is organized as follows:
+
 
 
 Each subproject has its own configuration files (e.g., `package.json`, `tailwind.config.js`, etc.) and public assets.
@@ -71,17 +72,24 @@ The application’s pages are located in `src/Pages` and include:
 
 - **AnalyticsPage.jsx:** Displays analytics insights with charts (powered by Recharts).
 - **ArchivePage.jsx:** Archives past menus and historical sales data.
-- **ConfirmSignUp.jsx:** User confirmation screen after sign-up.
-- **DishesPage.jsx:** Lists and manages dishes.
 - **HomePage.jsx:** The landing page.
+- **OrdersPage.jsx:** Displays order information.
+
+##### Menus Subdirectory
+- **DishLibraryPage.jsx:** Displays a library of dishes for selection.
 - **LiveMenuPage.jsx:** Shows the current live menu.
 - **MenuCreationPage.jsx:** Provides an interface for creating new menus.
+- **MenuIndex.jsx:** Index page for menu management.
 - **MenuPage.jsx:** Detailed view of an individual menu.
-- **MenusPage.jsx & MyMenusPage.jsx:** Lists of all menus and user-specific menus.
-- **OrdersPage.jsx:** Displays order information.
+- **MyMenusPage.jsx:** Displays menus owned by the user.
+
+##### UserAuth Subdirectory
+- **ConfirmSignUp.jsx:** User confirmation screen after sign-up.
 - **SignIn.jsx & SignUp.jsx:** Authentication pages.
 
-#### Backend
+---
+
+## Backend
 
 Inside `src/backend`, the following files handle server-side operations:
 
@@ -89,33 +97,55 @@ Inside `src/backend`, the following files handle server-side operations:
 - **aiInsights.js:** Processes sales data to offer AI-driven insights.
 - **uploads/**: Contains uploaded files (e.g., images or data blobs) used by the backend.
 
-#### Classes
+---
+
+## Classes
 
 - **dish.js & menu.js (in src/classes):** Define the data models for dishes and menus.
 
-#### Components
+---
+
+## Components
 
 The `src/components` directory is organized into subfolders based on functionality:
 
-- **Analytics:**  
-  - **Charts, WeatherPerformanceChart.jsx, processSalesData.js, processSalesData.test.js, sales_data.json:** These support data processing and chart display.
-- **Calendar:**  
-  - **calendardisplay.html & calendardisplay.jsx:** For calendar views.
-- **Common:**  
-  - **DeleteButtonWithConfirmation.jsx, FormInput.jsx, InfoBox.jsx:** Common UI elements shared across the project.
-- **Dishes:**  
-  - **AddDishPopup.jsx, DishBox.jsx, DishCard.jsx, DishForm.jsx, EditDishPopup.jsx:** Components for creating, editing, and displaying dishes.
-- **Menus:**  
-  - **DishSelectionPopup.jsx, GeneratedMenu.jsx, MenuCard.jsx, MenuForm.jsx, MenuNav.jsx, UploadMenuPopup.jsx:** Manage menu creation and display.
-- **Other Components:**  
-  - **Navbar.jsx:** Top navigation bar.
-  - **NewDishButton.jsx:** Button to add new dishes.
-  - **QRCodeComponent.jsx:** Generates QR codes linking to live menus.
-  - **SelectableDishList.jsx:** Allows selection of dishes during menu creation.
-- **Legacy Code:**  
-  - **OldPageVersions/**: Contains older versions of some pages for reference.
+#### Analytics  
+- **Charts, WeatherPerformanceChart.jsx, processSalesData.js, processSalesData.test.js, sales_data.json:** These support data processing and chart display.
 
-#### Constants, Context, and Hooks
+#### Calendar  
+- **calendardisplay.html & calendardisplay.jsx:** For calendar views.
+
+#### Common  
+- **DeleteButtonWithConfirmation.jsx:** Adds delete button with user confirmation.
+- **FormInput.jsx:** Standardized form input field.
+- **InfoBox.jsx:** Generic information display box.
+
+#### Dishes  
+- **AddDishPopup.jsx:** Allows users to add new dishes.
+- **DishBox.jsx:** Displays dish details.
+- **DishCard.jsx:** Card view for dish items.
+- **DishForm.jsx:** Form for creating or editing dishes.
+- **EditDishPopup.jsx:** Popup to edit dish details.
+- **SelectableDishList.jsx:** Allows dish selection for menu creation.
+
+#### Menus  
+- **DishSelectionPopup.jsx:** Popup for selecting dishes to add to a menu.
+- **GeneratedMenu.jsx:** Shows generated menu based on user input.
+- **MenuCard.jsx:** Displays a single menu card.
+- **MenuForm.jsx:** Form for creating or editing a menu.
+- **MenuNav.jsx:** Navigation related to menu management.
+- **UploadMenuPopup.jsx:** Allows uploading of menus from files.
+
+#### Other Components  
+- **Navbar.jsx:** Top navigation bar.
+- **QRCodeComponent.jsx:** Generates QR codes linking to live menus.
+
+#### Legacy Code  
+- **OldPageVersions/**: Contains older versions of some pages for reference.
+
+---
+
+## Constants, Context, and Hooks
 
 - **Constants (`src/constants`):**  
   - Files like `names.js` and `websites.js` provide project-specific constants.
@@ -123,15 +153,18 @@ The `src/components` directory is organized into subfolders based on functionali
   - **AuthContext.js:** Manages user authentication state.
 - **Hooks (`src/hooks`):**  
   - **useDishes.js:** Retrieves dish data.
-  - **useFetchMenus.js:** Fetches menus from the database.
   - **useMenus.js:** Provides full menu management capabilities (fetching, updating, deleting, setting live, etc.).
 
-#### Services
+---
+
+## Services
 
 - **dishService.js & menuService.js (in src/services):**  
   - Handle CRUD operations for dishes and menus against the database.
 
-#### Utils
+---
+
+## Utils
 
 - **auth.js:** Contains AWS Cognito user authentication logic.
 - **menuHelpers.js:** Offers helper functions to filter and categorize menus.
@@ -154,4 +187,6 @@ This wiki page outlines the overall architecture of the repository. The code bas
 
 For further details, developers should refer to the individual README files within each subdirectory and review the inline documentation within the source files.
 
-*This documentation was generated based on the latest directory structure found in [`project_structure.txt`](&#8203;:contentReference[oaicite:2]{index=2}&#8203;:contentReference[oaicite:3]{index=3}).*
+*This documentation was generated based on the latest directory structure found in [`project_structure.txt`]().*
+
+
