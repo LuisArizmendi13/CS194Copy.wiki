@@ -90,19 +90,26 @@ Here use the buttons to cancel r scroll through your dishes, viewing their ingre
 Lets check out our newly set to live Menu!  
 
 ### AI Generate Button 
-An alternative method to make a menu is to use the AI Generate button instead. The idea of this is to use a photo or pdf of a preexisting menu and use the power of AI to make the menu for you. No need to go through the tedious process of making it yourself.  
+An alternative method to make a menu is to use the AI Generate button instead. The idea of this is to use a photo or pdf of a preexisting menu and use the power of AI to make the menu for you. No need to go through the tedious process of making it yourself. TO use it click this salmon colored button. Then the pop up below will appear. 
 
-![Screenshot 2025-03-19 221425](https://github.com/user-attachments/assets/7930c827-10ce-45b3-b9a2-aadaf2eda580) 
+![Screenshot 2025-03-19 221425](https://github.com/user-attachments/assets/7930c827-10ce-45b3-b9a2-aadaf2eda580)  
+Enter your menu's name and give it a file like an image or pdf. Be warned that this feature can potentially fail if text is not clear or cluttered in the file or if AI we utilize fails. Once you complete filling out this, click upload (or cancel if you no longer want to continue).
 
-![Screenshot 2025-03-19 221504](https://github.com/user-attachments/assets/d50d9022-7f71-4768-b4af-d141bbb2c772)
+![Screenshot 2025-03-19 221504](https://github.com/user-attachments/assets/d50d9022-7f71-4768-b4af-d141bbb2c772)  
 
-![Screenshot 2025-03-19 221532](https://github.com/user-attachments/assets/6e3c47bc-cc42-4546-80c4-7a8ba7f3da4d) 
+Here is a side by side of an example using this function with the pdf in question to the right notice the menu names, description, and prices, this feature will parse through it. Click Upload when ready.
 
-![Screenshot 2025-03-19 221550](https://github.com/user-attachments/assets/0cc6e627-1bdd-4842-a536-f06cdb58bc39)
+![Screenshot 2025-03-19 221532](https://github.com/user-attachments/assets/6e3c47bc-cc42-4546-80c4-7a8ba7f3da4d)  
+Once uploaded a uploading ... will appear to signify its being processed. On the right shows messages coming from our backend which is handling API calls. It confirms it received the fake menu(1).pdf and then that it is being sent to AWS Texttract. This AWS feature will extract raw text, before we send this text to an OpenAI (ChatGPT) API so that it can parse through it. Since menus can range in format, noise (from blurriness, other pictures, and details we dont track), and labeling (it may not always be clear what a description vs title is) we use LLMs to gove us flexibility to reason through what every piece of text is, whether its a price, description, ect.  
 
-![Screenshot 2025-03-19 221625](https://github.com/user-attachments/assets/53605c7a-2b94-4ce1-9738-f60b6189551a)
+![Screenshot 2025-03-19 221550](https://github.com/user-attachments/assets/0cc6e627-1bdd-4842-a536-f06cdb58bc39) 
+The call to the LLM returns a json with relevant menu data like name, description, and price. Once its done our Uploading ... will change to a Done Processing ... . We can now close this pop up. We should have an AI made menu now in our menus page after refreshing.
 
-![Screenshot 2025-03-19 221648](https://github.com/user-attachments/assets/d7027c9e-95ce-4d47-a111-836b477719f9)
+![Screenshot 2025-03-19 221625](https://github.com/user-attachments/assets/53605c7a-2b94-4ce1-9738-f60b6189551a) 
+The image above shows the newly added AI 192, lets edit it to see details. This is the same edit page and button for all menus whether AI generated or not, functionally speaking. Data will differ based on user input.  
+
+![Screenshot 2025-03-19 221648](https://github.com/user-attachments/assets/d7027c9e-95ce-4d47-a111-836b477719f9) 
+The image above shows some of what we where able to extract and the options to edit, update dishes, and delete the menu. 
 
 ### Dishes Library 
 Clicking to the Dishes Library Page you will be shown all the dishes you have. There are also associated buttons to edit them, delete them, and links to drop down the ingredients per dish.
